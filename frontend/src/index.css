@@ -1,0 +1,46 @@
+/* frontend/src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-void-black: #000000;
+  --color-core-white: #ffffff;
+  --color-ghost-grey: #64748b;
+  --color-signal-emerald: #10b981;
+  --color-stream-skyblue: #0ea5e9;
+  --color-alert-brown: #78350f;
+}
+
+:root {
+  font-family: 'Share Tech Mono', monospace;
+  background-color: var(--color-void-black);
+  color: var(--color-core-white);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--color-void-black);
+}
+
+/* Custom Cybernetic Terminal Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-void-black);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ghost-grey);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-signal-emerald);
+}
